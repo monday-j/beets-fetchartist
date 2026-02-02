@@ -186,7 +186,7 @@ class FetchArtistPlugin(plugins.BeetsPlugin):
         image = search[0]['style']
 
         # strip url from style
-        cover = re.search('\(([^)]+)', image).group(1)
+        cover = re.search(r'\(([^)]+)', image).group(1)
 
         # this is a custom value that improves the image quality
         cover = cover.replace('/ar0/', '/770x0/')
