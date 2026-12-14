@@ -2,6 +2,9 @@
 
 A plugin that fetches artist covers from multiple sources including MusicBrainz-linked services (Bandcamp, Discogs) and Wikipedia. The plugin uses MusicBrainz API to find external service URLs for artists and then fetches high-quality cover images from those services.
 
+> [!NOTE]
+> This was shamelessly vibecoded using GitHub Copilot.
+
 ## Features
 
 - **MusicBrainz Integration**: Uses MusicBrainz API to find artist profiles on external services
